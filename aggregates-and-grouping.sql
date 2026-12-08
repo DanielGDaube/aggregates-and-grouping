@@ -9,3 +9,5 @@ SELECT AVG(UnitPrice) FROM products;
 SELECT MAX(UnitPrice) FROM products;
 
 SELECT SupplierID, COUNT(*) FROM products GROUP BY SupplierID;
+
+SELECT CategoryID, AVG(UnitPrice) FROM products GROUP BY CategoryID;
